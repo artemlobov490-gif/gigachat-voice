@@ -1,0 +1,9 @@
+{
+  "id": "gigachat-voice",
+  "name": "GigaChat Assistant",
+  "version": "2.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Голосовой и текстовый ИИ-ассистент с управлением хранилищем Obsidian",
+  "author": "Daniil",
+  "isDesktopOnly": false
+}

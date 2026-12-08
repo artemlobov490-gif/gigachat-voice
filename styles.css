@@ -1,0 +1,366 @@
+.giga-sidebar-wrap {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 10px 12px;
+    gap: 10px;
+    background: var(--background-primary);
+    color: var(--text-normal);
+    font-family: var(--font-interface);
+}
+.giga-top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 12px;
+    border-radius: 12px;
+    background: var(--background-secondary);
+    border: 1px solid var(--background-modifier-border);
+}
+.giga-brand {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+.giga-pulse-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--interactive-accent);
+    box-shadow: 0 0 8px rgba(var(--interactive-accent-rgb), 0.7);
+    animation: gigaPulse 2.4s infinite ease-in-out;
+}
+@keyframes gigaPulse {
+    0%, 100% { transform: scale(0.95); opacity: 0.8; }
+    50% { transform: scale(1.2); opacity: 1; }
+}
+.giga-brand-title {
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: -0.01em;
+}
+.giga-model-select {
+    font-family: var(--font-monospace);
+    font-size: 11px !important;
+    height: 24px !important;
+    padding: 0 8px !important;
+    border-radius: 6px !important;
+    background: rgba(var(--interactive-accent-rgb), 0.12) !important;
+    color: var(--text-accent) !important;
+    border: 1px solid rgba(var(--interactive-accent-rgb), 0.25) !important;
+    cursor: pointer;
+}
+.giga-icon-btn {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    color: var(--text-muted);
+    padding: 4px 7px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: background 0.15s ease, color 0.15s ease;
+}
+.giga-icon-btn:hover {
+    color: var(--text-normal);
+    background: var(--background-modifier-hover) !important;
+}
+.giga-mode-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px;
+    padding: 3px;
+    border-radius: 10px;
+    background: var(--background-secondary);
+    border: 1px solid var(--background-modifier-border);
+}
+.giga-mode-tab {
+    border: 1px solid transparent !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    color: var(--text-muted);
+    font-size: 12px;
+    font-weight: 500;
+    padding: 5px 8px;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+.giga-mode-tab.active {
+    background: var(--background-primary) !important;
+    color: var(--text-normal) !important;
+    border-color: var(--background-modifier-border) !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12) !important;
+}
+.giga-chat-feed {
+    flex: 1;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 4px 2px;
+}
+.giga-empty-state {
+    margin: auto;
+    text-align: center;
+    padding: 20px 14px;
+    color: var(--text-muted);
+    max-width: 260px;
+}
+.giga-empty-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-normal);
+    margin-bottom: 6px;
+}
+.giga-empty-hint {
+    font-size: 12px;
+    line-height: 1.45;
+}
+.giga-msg {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 10px 13px;
+    border-radius: 12px;
+    font-size: 13.5px;
+    line-height: 1.55;
+    word-break: break-word;
+}
+.giga-msg-user {
+    align-self: flex-end;
+    max-width: 88%;
+    background: rgba(var(--interactive-accent-rgb), 0.14);
+    border: 1px solid rgba(var(--interactive-accent-rgb), 0.28);
+    color: var(--text-normal);
+    border-bottom-right-radius: 4px;
+}
+.giga-msg-ai {
+    align-self: stretch;
+    background: var(--background-secondary);
+    border: 1px solid var(--background-modifier-border);
+    color: var(--text-normal);
+    border-bottom-left-radius: 4px;
+}
+.giga-msg-text {
+    white-space: pre-wrap;
+}
+.giga-msg-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 4px;
+    padding-top: 8px;
+    border-top: 1px solid var(--background-modifier-border);
+}
+.giga-act-btn {
+    font-size: 11.5px !important;
+    padding: 3px 9px !important;
+    height: auto !important;
+    border-radius: 6px !important;
+    background: var(--background-primary) !important;
+    border: 1px solid var(--background-modifier-border) !important;
+    color: var(--text-muted) !important;
+    cursor: pointer;
+    box-shadow: none !important;
+}
+.giga-act-btn:hover {
+    color: var(--text-accent) !important;
+    border-color: var(--interactive-accent) !important;
+}
+.giga-composer-wrap {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+.giga-suggest-menu {
+    position: absolute;
+    bottom: calc(100% + 6px);
+    left: 0;
+    right: 0;
+    max-height: 180px;
+    overflow-y: auto;
+    background: var(--background-secondary);
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.28);
+    padding: 4px;
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+.giga-suggest-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6px 10px;
+    border-radius: 7px;
+    font-size: 12.5px;
+    cursor: pointer;
+    color: var(--text-normal);
+}
+.giga-suggest-item:hover, .giga-suggest-item.active {
+    background: rgba(var(--interactive-accent-rgb), 0.16);
+    color: var(--text-accent);
+}
+.giga-suggest-meta {
+    font-family: var(--font-monospace);
+    font-size: 10.5px;
+    color: var(--text-faint);
+}
+.giga-composer {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 8px 10px;
+    border-radius: 12px;
+    background: var(--background-secondary);
+    border: 1px solid var(--background-modifier-border);
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.giga-composer:focus-within {
+    border-color: var(--interactive-accent);
+    box-shadow: 0 0 0 2px rgba(var(--interactive-accent-rgb), 0.16);
+}
+.giga-chips-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+.giga-ctx-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-family: var(--font-monospace);
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 6px;
+    background: rgba(var(--interactive-accent-rgb), 0.14);
+    color: var(--text-accent);
+    border: 1px solid rgba(var(--interactive-accent-rgb), 0.25);
+}
+.giga-ctx-close {
+    cursor: pointer;
+    opacity: 0.7;
+    font-weight: bold;
+}
+.giga-ctx-close:hover { opacity: 1; }
+.giga-textarea {
+    width: 100%;
+    min-height: 44px;
+    max-height: 150px;
+    resize: none;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 2px 0 !important;
+    font-size: 13.5px;
+    line-height: 1.45;
+    color: var(--text-normal);
+}
+.giga-composer-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 4px;
+    border-top: 1px solid var(--background-modifier-border);
+}
+.giga-bar-left {
+    display: flex;
+    gap: 4px;
+}
+.giga-send-btn {
+    background: var(--interactive-accent) !important;
+    color: var(--text-on-accent) !important;
+    border: none !important;
+    border-radius: 7px !important;
+    padding: 4px 12px !important;
+    height: 26px !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+    cursor: pointer;
+}
+.giga-send-btn:disabled { opacity: 0.5; cursor: default; }
+.giga-cheatsheet {
+    position: fixed;
+    right: 20px;
+    bottom: 60px;
+    width: 300px;
+    max-width: 88vw;
+    background: var(--background-secondary);
+    border: 1px solid var(--interactive-accent);
+    border-radius: 12px;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+    z-index: 9999;
+    overflow: hidden;
+}
+.giga-cs-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 12px;
+    background: rgba(var(--interactive-accent-rgb), 0.14);
+    border-bottom: 1px solid var(--background-modifier-border);
+    cursor: grab;
+    touch-action: none;
+}
+.giga-cs-title { font-size: 12.5px; font-weight: 600; }
+.giga-cs-btns { display: flex; gap: 4px; }
+.giga-cs-btn { padding: 1px 7px !important; height: 22px !important; font-size: 11px !important; }
+.giga-cs-body { padding: 10px 12px; font-size: 12.5px; line-height: 1.5; max-height: 260px; overflow-y: auto; }
+.giga-cs-line { margin-bottom: 4px; }
+.giga-user-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 6px;
+    margin-top: 2px;
+}
+.giga-msg-text {
+    user-select: text;
+    -webkit-user-select: text;
+}
+.giga-wikilink {
+    display: inline-block;
+    padding: 1px 6px;
+    margin: 0 2px;
+    border-radius: 5px;
+    font-family: var(--font-monospace);
+    font-size: 12px;
+    background: rgba(var(--interactive-accent-rgb), 0.14);
+    color: var(--text-accent);
+    border: 1px solid rgba(var(--interactive-accent-rgb), 0.28);
+    cursor: pointer;
+}
+.giga-wikilink:hover {
+    background: rgba(var(--interactive-accent-rgb), 0.25);
+}
+.giga-stop-btn {
+    background: rgba(239, 68, 68, 0.18) !important;
+    color: #ef4444 !important;
+    border: 1px solid rgba(239, 68, 68, 0.35) !important;
+}
+.giga-msg-ai .giga-msg-text {
+    white-space: normal;
+}
+.giga-msg-ai .giga-msg-text p {
+    margin: 0 0 8px 0;
+}
+.giga-msg-ai .giga-msg-text p:last-child {
+    margin-bottom: 0;
+}
+.giga-msg-ai .giga-msg-text h1,
+.giga-msg-ai .giga-msg-text h2,
+.giga-msg-ai .giga-msg-text h3 {
+    margin: 10px 0 6px 0;
+    font-size: 14.5px;
+    font-weight: 600;
+}
+.giga-msg-ai .giga-msg-text ul,
+.giga-msg-ai .giga-msg-text ol {
+    margin: 4px 0 8px 0;
+    padding-left: 18px;
+}
+.giga-msg-ai .giga-msg-text li {
+    margin-bottom: 3px;
+}
